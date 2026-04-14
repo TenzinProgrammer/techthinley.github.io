@@ -1,0 +1,29 @@
+title: techthinley
+description: "Apps for communities that matter — Tibetan, Hindi, Tamil, and African language apps for diaspora communities worldwide."
+url: "https://techthinley.github.io"
+baseurl: ""
+author: Tenzin Thinley
+email: ""
+twitter_username: techthinley
+github_username: techthinley
+
+# Build settings
+markdown: kramdown
+theme: null
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Collections
+collections:
+  apps:
+    output: true
+    permalink: /apps/:name/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "apps"
+    values:
+      layout: "app"
